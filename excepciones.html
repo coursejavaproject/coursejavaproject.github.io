@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excepciones en Java</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2 class="section-title">Manejo de Excepciones en Java</h2>
+      <p>
+        Una excepción en Java es un evento inesperado que ocurre durante la
+        ejecución de un programa y que interrumpe su flujo normal. Cuando un
+        método encuentra una situación que no puede manejar, lanza una
+        excepción. El mecanismo de manejo de excepciones de Java permite que los
+        programas manejen estos errores de forma controlada y elegante.
+      </p>
+
+      <div class="fundamentals-section">
+        <h3 class="section-title">Tipos de Excepciones</h3>
+        <p>
+          En Java, las excepciones se dividen en tres categorías principales,
+          todas ellas derivadas de la clase base Throwable.
+        </p>
+        <table class="exceptions-table">
+          <thead>
+            <tr>
+              <th>Categoría</th>
+              <th>Descripción</th>
+              <th>Ejemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Checked Exceptions</td>
+              <td>
+                Son errores que deben ser declarados en el método con throws o
+                manejados con try-catch. El compilador las verifica en tiempo de
+                compilación.
+              </td>
+              <td>IOException, SQLException</td>
+            </tr>
+            <tr>
+              <td>Unchecked Exceptions</td>
+              <td>
+                Son errores de lógica o programación que no necesitan ser
+                declarados o manejados. El compilador no las verifica.
+              </td>
+              <td>NullPointerException, ArrayIndexOutOfBoundsException</td>
+            </tr>
+            <tr>
+              <td>Errors</td>
+              <td>
+                Son errores graves del sistema que no se pueden recuperar, como
+                problemas con la JVM.
+              </td>
+              <td>StackOverflowError, OutOfMemoryError</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="code-example-section">
+        <h3 class="section-title">Manejo Básico: try, catch y finally</h3>
+        <p>
+          Para manejar una excepción, se utiliza el bloque try-catch. El código
+          propenso a errores se coloca dentro del bloque try, y si ocurre una
+          excepción, el control pasa al bloque catch para ser manejado.
+        </p>
+        <pre>
+<code class="language-java">
+public class ManejoExcepciones {
+    public static void main(String[] args) {
+        try {
+            // Bloque try: Código que puede generar una excepción
+            int resultado = 10 / 0; // Esto lanza una ArithmeticException
+        } catch (ArithmeticException e) {
+            // Bloque catch: Captura y maneja la excepción
+            System.out.println("Error: No se puede dividir por cero.");
+            System.out.println("Mensaje de la excepción: " + e.getMessage());
+        } finally {
+            // Bloque finally: Se ejecuta siempre, haya o no excepción
+            System.out.println("El bloque finally siempre se ejecuta.");
+        }
+    }
+}
+</code>
+            </pre>
+        <p>
+          En el ejemplo anterior, el programa no se detiene abruptamente. En su
+          lugar, el bloque catch maneja la excepción, imprimiendo un mensaje de
+          error y permitiendo que la ejecución continúe de manera controlada.
+        </p>
+      </div>
+
+      <div class="section-summary">
+        <p>
+          Comprender el manejo de excepciones es fundamental para escribir
+          código robusto y confiable. Te permite anticipar errores y
+          proporcionar una respuesta adecuada en lugar de dejar que tu programa
+          falle.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

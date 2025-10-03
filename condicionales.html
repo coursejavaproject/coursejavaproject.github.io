@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Estructuras condicionales en Java</h2>
+      <p>
+        Las estructuras condicionales, como if, else if y else, son
+        fundamentales en la programación. Permiten que tu programa tome
+        decisiones, ejecutando un bloque de código si una condición es verdadera
+        y otro si es falsa.
+      </p>
+
+      <h3>La sentencia if</h3>
+      <p>
+        La sentencia if es la forma más básica de una condición. Si la expresión
+        dentro de los paréntesis es verdadera (<code>true</code>), el código
+        dentro de las llaves se ejecutará.
+      </p>
+      <pre><code>
+int calificacion = 85;
+
+if (calificacion >= 60) {
+    System.out.println("Has aprobado el examen.");
+}
+      </code></pre>
+
+      <h3>La sentencia if-else</h3>
+      <p>
+        La sentencia if-else proporciona una alternativa. Si la condición del if
+        es falsa, el código dentro del bloque else se ejecutará en su lugar.
+      </p>
+      <pre><code>
+int edad = 16;
+
+if (edad >= 18) {
+    System.out.println("Eres mayor de edad.");
+} else {
+    System.out.println("Eres menor de edad.");
+}
+      </code></pre>
+
+      <h3>La sentencia if-else if-else</h3>
+      <p>
+        Para manejar múltiples condiciones, puedes encadenar varias sentencias
+        else if. El programa revisará cada condición en orden y ejecutará el
+        primer bloque que encuentre verdadero. Si ninguna de las condiciones es
+        verdadera, se ejecutará el bloque else final.
+      </p>
+      <pre><code>
+int puntaje = 75;
+
+if (puntaje >= 90) {
+    System.out.println("Tienes una A.");
+} else if (puntaje >= 80) {
+    System.out.println("Tienes una B.");
+} else if (puntaje >= 70) {
+    System.out.println("Tienes una C.");
+} else {
+    System.out.println("Necesitas mejorar.");
+}
+      </code></pre>
+
+      <h3>Sentencias if anidadas</h3>
+      <p>
+        Puedes colocar una sentencia if dentro de otra. Esto se conoce como if
+        anidado y es útil para verificar múltiples niveles de condiciones que
+        dependen unas de otras.
+      </p>
+      <pre><code>
+boolean tieneDinero = true;
+boolean tieneHambre = true;
+
+if (tieneDinero) {
+    if (tieneHambre) {
+        System.out.println("Puedes comprar comida.");
+    } else {
+        System.out.println("Puedes ahorrar tu dinero.");
+    }
+} else {
+    System.out.println("No puedes comprar nada.");
+}
+      </code></pre>
+
+      <h3>El Operador Ternario</h3>
+      <p>
+        El operador ternario es una forma abreviada de escribir una sentencia
+        if-else simple. Su sintaxis es: condicion ? valor_si_verdadero :
+        valor_si_falso;
+      </p>
+      <pre><code>
+int saldo = 50;
+String estado = (saldo > 0) ? "Cuenta activa" : "Cuenta inactiva";
+System.out.println(estado);
+      </code></pre>
+
+      <p>
+        Dominar las estructuras condicionales es esencial para escribir código
+        que pueda tomar decisiones y adaptarse a diferentes situaciones.<br /><br /><br />
+      </p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Métodos en Java</h2>
+      <p>
+        Un <strong>método</strong> en Java es un bloque de código que realiza
+        una tarea específica. Es una forma de organizar tu programa, haciéndolo
+        más fácil de leer, reutilizar y mantener. Piensa en un método como una
+        "función" o un "procedimiento".
+      </p>
+
+      <h3>1. La Estructura de un Método</h3>
+      <p>
+        Un método se define por su tipo de retorno, su nombre, y sus parámetros
+        (si los tiene).
+      </p>
+      <pre><code>
+// Modificador de acceso  Tipo de retorno  Nombre del método ( Parámetros )
+public int sumar ( int a, int b ) {
+    // Cuerpo del método
+    return a + b;
+}
+        </code></pre>
+      <ul>
+        <li>
+          <strong>Modificador de acceso:</strong> Define quién puede acceder al
+          método (ej. <code>public</code>).
+        </li>
+        <li>
+          <strong>Tipo de retorno:</strong> El tipo de dato que el método
+          devolverá (ej. <code>int</code>, <code>String</code>,
+          <code>void</code> si no devuelve nada).
+        </li>
+        <li>
+          <strong>Nombre del método:</strong> El nombre que usarás para llamar
+          al método.
+        </li>
+        <li>
+          <strong>Parámetros:</strong> Los valores que el método necesita para
+          funcionar, dentro de paréntesis.
+        </li>
+      </ul>
+
+      <h3>2. Tipos de Métodos</h3>
+      <p>Los métodos se pueden clasificar según si devuelven un valor o no:</p>
+      <ul>
+        <li>
+          <strong>Métodos con valor de retorno:</strong> Devuelven un valor de
+          un tipo específico (ej. un int o un String). Usan la palabra clave
+          return.
+          <pre><code class="language-java">
+public int multiplicar(int num1, int num2) {
+    int resultado = num1 * num2;
+    return resultado; // Devuelve un valor entero
+}
+                </code></pre>
+        </li>
+        <li>
+          <strong>Métodos sin valor de retorno:</strong> Realizan una acción
+          pero no devuelven nada. Usan el tipo de retorno void.
+          <pre><code class="language-java">
+public void saludar(String nombre) {
+    System.out.println("Hola, " + nombre);
+    // No hay 'return'
+}
+                </code></pre>
+        </li>
+      </ul>
+
+      <h3>3. Llamar a un Método</h3>
+      <p>
+        Para usar un método, simplemente lo "llamas" por su nombre, pasando los
+        argumentos necesarios.
+      </p>
+      <pre><code class="language-java">
+public static void main(String[] args) {
+    // Crear una instancia de la clase que contiene los métodos
+    // Asumiendo que los métodos están en una clase llamada Calculadora
+    Calculadora miCalculadora = new Calculadora();
+
+    // Llamar al método multiplicar y guardar el resultado
+    int producto = miCalculadora.multiplicar(5, 3);
+    System.out.println("El producto es: " + producto); // Imprime: 15
+
+    // Llamar al método saludar
+    miCalculadora.saludar("Ana"); // Imprime: Hola, Ana
+}
+        </code></pre>
+    </div>
+  </body>
+</html>

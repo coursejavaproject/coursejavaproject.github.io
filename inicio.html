@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bienvenido al curso de Java</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2 class="title-welcome">¡Bienvenido al curso de Java!</h2>
+      <p class="intro-paragraph">
+        Este curso está diseñado para guiarte a través del apasionante mundo de
+        la programación en Java. Aprenderás desde los fundamentos más sólidos
+        hasta los conceptos avanzados que te permitirán crear aplicaciones
+        poderosas. Usa el menú de la izquierda para comenzar a explorar los
+        temas.
+      </p>
+
+      <div class="fundamentals-section">
+        <h3 class="section-title">Fundamentos del Lenguaje Java</h3>
+        <p class="section-paragraph">
+          Java es un lenguaje de programación orientado a objetos. Su principal
+          fortaleza radica en el principio "Escribe una vez, ejecuta en
+          cualquier lugar" (Write Once, Run Anywhere - WORA). Esto significa que
+          el código que escribas en una máquina virtual de Java (JVM) se puede
+          ejecutar en cualquier sistema operativo que tenga una JVM instalada,
+          sin necesidad de ser recompilado.
+        </p>
+        <ul class="info-list">
+          <li>
+            <strong>Orientado a Objetos:</strong> Organiza el código en torno a
+            objetos, lo que facilita el desarrollo de aplicaciones complejas y
+            modulares.
+          </li>
+          <li>
+            <strong>Plataforma Independiente:</strong> Se ejecuta en la Máquina
+            Virtual de Java (JVM), lo que garantiza su portabilidad entre
+            diferentes sistemas operativos.
+          </li>
+          <li>
+            <strong>Amplia Comunidad:</strong> Cuenta con una de las comunidades
+            de desarrolladores más grandes del mundo, con vastas bibliotecas y
+            frameworks a tu disposición.
+          </li>
+        </ul>
+      </div>
+
+      <div class="install-section">
+        <h3 class="section-title">¿Qué necesitas para empezar?</h3>
+        <p class="section-paragraph">
+          Antes de sumergirte en el código, asegúrate de tener el entorno de
+          desarrollo listo. Esto incluye:
+        </p>
+        <ul class="requirements-list">
+          <li>
+            Un equipo con un sistema operativo compatible (Windows, macOS o
+            Linux).
+          </li>
+          <li>Conexión a internet para descargar el software necesario.</li>
+          <li>
+            El JDK (Java Development Kit), que incluye todas las herramientas
+            para compilar y ejecutar tu código.
+          </li>
+          <li>
+            Un IDE (Entorno de Desarrollo Integrado) como IntelliJ IDEA, que
+            facilitará mucho la escritura de código.
+          </li>
+        </ul>
+      </div>
+
+      <div class="install-section">
+        <h3 class="section-title">Pasos para instalar Java (JDK)</h3>
+        <p class="section-paragraph">
+          Sigue esta guía sencilla para tener Java funcionando en tu computadora
+          en pocos minutos.
+        </p>
+        <ol class="steps-list">
+          <li>
+            <strong>Descarga el JDK:</strong> Ve al sitio web oficial de Oracle
+            y descarga la última versión del Java Development Kit (JDK) para tu
+            sistema operativo.
+          </li>
+          <li>
+            <strong>Ejecuta el instalador:</strong> Abre el archivo descargado.
+            La instalación es un proceso sencillo: simplemente sigue las
+            instrucciones en pantalla.
+          </li>
+          <li>
+            <strong>Configura las variables de entorno:</strong> Este paso es
+            crucial para que tu sistema operativo reconozca el comando java en
+            cualquier ubicación.
+            <ul>
+              <li>
+                Crea una nueva variable de sistema llamada JAVA_HOME y asigna la
+                ruta de instalación de tu JDK.
+              </li>
+              <li>
+                Añade la ruta del subdirectorio bin (ej. C:\Program
+                Files\Java\jdk-17\bin) a la variable de entorno Path.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Verifica la instalación:</strong> Abre la línea de comandos
+            (Terminal o Símbolo del Sistema) y escribe java -version. Si la
+            instalación fue exitosa, verás la versión de Java que acabas de
+            instalar.
+          </li>
+        </ol>
+      </div>
+
+      <div class="code-example-section">
+        <h3 class="section-title">Tu primer programa: "Hola Mundo"</h3>
+        <p class="section-paragraph">
+          Este es el programa tradicional para empezar en cualquier lenguaje.
+          Copia este código, guárdalo como HelloWorld.java y ejecútalo para ver
+          el resultado.
+        </p>
+        <pre>
+                <code class="language-java">
+public class HelloWorld {
+    public static void main(String[] args) {
+        // Imprime "Hola, Mundo!" en la consola
+        System.out.println("Hola, Mundo!");
+    }
+}
+                </code>
+            </pre>
+      </div>
+    </div>
+  </body>
+</html>

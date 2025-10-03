@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Clases y Objetos en Java</h2>
+      <p>
+        En la Programación Orientada a Objetos (POO), los conceptos de
+        <strong>Clase</strong> y <strong>Objeto</strong> son fundamentales.
+        Piensa en ellos como un plano y una casa construida a partir de ese
+        plano.
+      </p>
+
+      <h3>1. La Clase: El Plano</h3>
+      <p>
+        Una Clase es una plantilla o un molde para crear objetos. Define las
+        propiedades que tendrá un objeto (llamadas atributos) y las acciones que
+        puede realizar (llamadas métodos).
+      </p>
+      <p>
+        Por ejemplo, si queremos modelar un coche, la clase Coche definiría que
+        todos los coches tienen:
+      </p>
+      <ul>
+        <li><strong>Atributos:</strong> Marca, modelo, color, velocidad.</li>
+        <li><strong>Métodos:</strong> arrancar(), acelerar(), frenar().</li>
+      </ul>
+      <pre><code>
+public class Coche {
+    // Atributos de la clase
+    String marca;
+    String modelo;
+    String color;
+    int velocidad;
+
+    // Constructor
+    public Coche(String marca, String modelo, String color) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.color = color;
+        this.velocidad = 0; // Velocidad inicial
+    }
+
+    // Métodos de la clase
+    public void acelerar() {
+        velocidad++;
+    }
+
+    public void frenar() {
+        velocidad--;
+    }
+}
+        </code></pre>
+
+      <h3>2. El Objeto: La Casa Real</h3>
+      <p>
+        Un Objeto es una instancia de una clase. Es la realización concreta del
+        plano. Cada objeto tiene sus propios valores para los atributos, pero
+        comparte los mismos métodos definidos en la clase.
+      </p>
+      <p>
+        Usando la clase "Coche", podemos crear varios objetos, cada uno con sus
+        propias características:
+      </p>
+      <ul>
+        <li>
+          <code>coche1</code>: Es un Objeto con marca = "Toyota", modelo =
+          "Corolla", color = "rojo".
+        </li>
+        <li>
+          <code>coche2</code>: Es otro Objeto con marca = "Ford", modelo =
+          "Mustang", color = "negro".
+        </li>
+      </ul>
+      <pre><code>
+public static void main(String[] args) {
+    // Creación de un objeto de la clase Coche
+    Coche coche1 = new Coche("Toyota", "Corolla", "rojo");
+                
+    // Llamada a un método del objeto
+    coche1.acelerar();
+                
+    System.out.println("El " + coche1.marca + " " + coche1.modelo + " va a " + coche1.velocidad + " km/h");
+}
+        </code></pre>
+
+      <h3>Resumen</h3>
+      <p>
+        En resumen, la Clase es la definición abstracta, el molde. El Objeto es
+        la entidad real que se crea a partir de ese molde, con sus propios datos
+        y la capacidad de usar los métodos de la clase.
+      </p>
+    </div>
+  </body>
+</html>

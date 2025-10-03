@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colecciones en Java</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="content-text">
+        <h2 class="section-title">Colecciones en Java</h2>
+        <p>
+            El Java Collections Framework es una arquitectura unificada que proporciona interfaces y clases para representar y manipular grupos de objetos. Es una parte fundamental de Java que facilita la organización y el manejo de datos de forma eficiente.
+        </p>
+
+        <div class="fundamentals-section">
+            <h3 class="section-title">Principales Interfaces de Colecciones</h3>
+            <p>
+                El framework de colecciones se basa en tres interfaces principales, cada una con características únicas:
+            </p>
+            <table class="exceptions-table">
+                <thead>
+                    <tr>
+                        <th>Interfaz</th>
+                        <th>Descripción</th>
+                        <th>Implementaciones Comunes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>List</td>
+                        <td>
+                            Una colección ordenada (secuencia) que permite elementos duplicados. Los elementos se acceden por su índice numérico.
+                        </td>
+                        <td>ArrayList, LinkedList</td>
+                    </tr>
+                    <tr>
+                        <td>Set</td>
+                        <td>
+                            Una colección que no permite elementos duplicados. No mantiene un orden específico.
+                        </td>
+                        <td>HashSet, TreeSet</td>
+                    </tr>
+                    <tr>
+                        <td>Map</td>
+                        <td>
+                            Un objeto que mapea claves a valores. Las claves son únicas, pero los valores pueden ser duplicados. No es una verdadera "colección" pero es parte del framework.
+                        </td>
+                        <td>HashMap, TreeMap</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-example-section">
+            <h3 class="section-title">Ejemplo con ArrayList (List)</h3>
+            <p>
+                ArrayList es una de las implementaciones más usadas de la interfaz List. Es un arreglo dinámico que puede crecer o decrecer según sea necesario.
+            </p>
+            <pre>
+<code class="language-java">
+import java.util.ArrayList;
+import java.util.List;
+
+public class EjemploArrayList {
+    public static void main(String[] args) {
+        // Crear una lista de tipo String
+        List<String> frutas = new ArrayList<>();
+
+        // Añadir elementos a la lista
+        frutas.add("Manzana");
+        frutas.add("Banana");
+        frutas.add("Manzana"); // Permite elementos duplicados
+
+        // Acceder a un elemento
+        System.out.println("La primera fruta es: " + frutas.get(0));
+
+        // Recorrer la lista
+        for (String fruta : frutas) {
+            System.out.println(fruta);
+        }
+    }
+}
+</code>
+            </pre>
+        </div>
+
+        <div class="code-example-section">
+            <h3 class="section-title">Ejemplo con HashSet (Set)</h3>
+            <p>
+                HashSet es una de las implementaciones más comunes de la interfaz Set. Se basa en tablas hash para un acceso rápido, y lo más importante: no almacena elementos duplicados.
+            </p>
+            <pre>
+<code class="language-java">
+import java.util.HashSet;
+import java.util.Set;
+
+public class EjemploHashSet {
+    public static void main(String[] args) {
+        // Crear un conjunto de tipo String
+        Set<String> colores = new HashSet<>();
+
+        // Añadir elementos al conjunto
+        colores.add("Rojo");
+        colores.add("Verde");
+        colores.add("Azul");
+        colores.add("Rojo"); // Este elemento duplicado es ignorado
+
+        // El conjunto solo tendrá 3 elementos: Rojo, Verde, Azul
+        System.out.println("Número de elementos: " + colores.size());
+        
+        // El orden de impresión no está garantizado
+        System.out.println(colores);
+    }
+}
+</code>
+            </pre>
+        </div>
+
+    </div>
+</body>
+</html>

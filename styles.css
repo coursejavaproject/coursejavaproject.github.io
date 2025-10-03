@@ -1,0 +1,146 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #333;
+  color: #000000;
+}
+
+.grid-container {
+  display: grid;
+  height: 100vh;
+  width: 100%;
+  grid-template-areas:
+    "header header"
+    "menu content";
+  grid-template-rows: 100px 1fr;
+  grid-template-columns: 300px 1fr;
+}
+
+.header-cell {
+  grid-area: header;
+}
+
+.menu-cell {
+  grid-area: menu;
+}
+
+.content-cell {
+  grid-area: content;
+  padding: 0;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  overflow-y: auto;
+}
+
+.header-content {
+  background-color: #222222;
+  text-align: center;
+  padding: 0 20px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-content h1 {
+  color: #ffffff;
+  margin: 0;
+  font-weight: 600;
+}
+
+.menu-content {
+  background-color: #333;
+  padding: 20px;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.menu-content h2 {
+  color: #ffffff;
+  border-bottom: 2px solid #666666;
+  padding-bottom: 5px;
+  font-size: 1.3em;
+}
+
+.menu-content ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-content li a {
+  text-decoration: none;
+  color: #ffffff;
+  display: block;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-content li a:hover {
+  background-color: #666666;
+  color: #ffffff;
+}
+
+.content-text {
+  background-color: #ffffff;
+  padding: 30px;
+}
+
+.content-text h2 {
+  color: #000000;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.content-text pre {
+  background-color: #222;
+  color: #f1f1f1;
+  padding: 30px;
+  border-left: 8px solid #666666;
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  border-radius: 4px;
+}
+
+@media screen and (max-width: 768px) {
+  .grid-container {
+    grid-template-areas: "header" "menu" "content";
+    grid-template-rows: 100px auto 1fr;
+    grid-template-columns: 1fr;
+  }
+}
+
+.exceptions-table {
+  width: 100%;
+  background-color: #111111;
+  margin: 20px 0;
+  font-size: 0.9em;
+  min-width: 400px;
+}
+
+.exceptions-table thead tr {
+  background-color: #111111;
+  color: #ffffff;
+  text-align: left;
+  font-weight: bold;
+}
+
+.exceptions-table th,
+.exceptions-table td {
+  padding: 12px 15px;
+}
+
+.exceptions-table tbody tr {
+  background-color: #ffffff;
+}

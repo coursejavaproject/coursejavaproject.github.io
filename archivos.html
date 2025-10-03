@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manejo de Archivos en Java</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2 class="section-title">Manejo de Archivos y Streams en Java</h2>
+      <p>
+        El manejo de archivos es una tarea fundamental en la programación. En
+        Java, esto se realiza a través de la clase java.io.File y varias clases
+        de "streams" (flujos) para leer y escribir datos. Esto permite que tus
+        programas interactúen con el sistema de archivos de la computadora, como
+        crear, leer, escribir y eliminar archivos.
+      </p>
+
+      <div class="fundamentals-section">
+        <h3 class="section-title">
+          Clases Principales para I/O (Entrada/Salida)
+        </h3>
+        <p>
+          El paquete java.io contiene clases poderosas para el manejo de
+          archivos. Las más comunes son:
+        </p>
+        <ul class="requirements-list">
+          <li>
+            <strong>File</strong>: Se usa para representar un archivo o un
+            directorio en el sistema de archivos. Permite crear, renombrar o
+            eliminar archivos.
+          </li>
+          <li>
+            <strong>FileWriter</strong> y <strong>FileReader</strong>: Se usan
+            para escribir y leer datos de caracteres de archivos. Son ideales
+            para trabajar con texto.
+          </li>
+          <li>
+            <strong>BufferedWriter</strong> y <strong>BufferedReader</strong>:
+            Envuelven a los anteriores para proporcionar una lectura/escritura
+            más eficiente al almacenar datos en un búfer.
+          </li>
+        </ul>
+      </div>
+
+      <div class="code-example-section">
+        <h3 class="section-title">
+          Ejemplo: Escribir y Leer un Archivo de Texto
+        </h3>
+        <p>
+          Este ejemplo demuestra cómo usar FileWriter y FileReader para escribir
+          una línea de texto en un archivo y luego leerla de vuelta.
+        </p>
+        <pre>
+<code class="language-java">
+import java.io.File;
+import java.io.FileWriter;
+import java.io.FileReader;
+import java.io.IOException;
+import java.io.BufferedReader;
+
+public class ManejoArchivos {
+    public static void main(String[] args) {
+        String nombreArchivo = "miarchivo.txt";
+        String contenido = "¡Hola, mundo del manejo de archivos!";
+
+        // --- Escribir en un archivo ---
+        try (FileWriter escritor = new FileWriter(nombreArchivo)) {
+            escritor.write(contenido);
+            System.out.println("Se escribió exitosamente en el archivo.");
+        } catch (IOException e) {
+            System.out.println("Ocurrió un error al escribir en el archivo.");
+            e.printStackTrace();
+        }
+
+        // --- Leer desde un archivo ---
+        try (BufferedReader lector = new BufferedReader(new FileReader(nombreArchivo))) {
+            String linea = lector.readLine();
+            System.out.println("Contenido del archivo: " + linea);
+        } catch (IOException e) {
+            System.out.println("Ocurrió un error al leer el archivo.");
+            e.printStackTrace();
+        }
+    }
+}
+</code>
+            </pre>
+      </div>
+
+      <div class="section-summary">
+        <p>
+          El manejo de archivos es un pilar de la programación para la
+          persistencia de datos. Entender los conceptos de File, escritores y
+          lectores te permitirá crear programas que puedan interactuar de manera
+          efectiva con la información externa a tu aplicación.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Variables y tipos de datos en Java</h2>
+      <p>
+        Una <strong>variable</strong> es un contenedor en la memoria de la
+        computadora donde se almacena un valor. Piensa en ella como una caja
+        etiquetada que guarda algo, como un número o un texto. En Java, cada
+        variable debe ser declarada con un tipo de dato específico, lo que
+        determina qué clase de información puede almacenar.
+      </p>
+
+      <h3>Tipos de Datos Primitivos</h3>
+      <p>
+        Java tiene ocho tipos de datos primitivos que son la base para el
+        almacenamiento de valores simples.
+      </p>
+      <ul>
+        <li>
+          <strong>byte:</strong> Almacena números enteros muy pequeños. Rango de
+          -128 a 127.
+        </li>
+        <li>
+          <strong>short:</strong> Almacena números enteros más grandes. Rango de
+          -32,768 a 32,767.
+        </li>
+        <li>
+          <strong>int:</strong> El tipo más común para números enteros. Rango de
+          aproximadamente -2 mil millones a 2 mil millones.
+        </li>
+        <li>
+          <strong>long:</strong> Para números enteros muy grandes, si `int` no
+          es suficiente. Se le añade una "L" al final del valor.
+        </li>
+        <li>
+          <strong>float:</strong> Para números de punto flotante (con decimales)
+          de precisión simple. Se le añade una "f" al final.
+        </li>
+        <li>
+          <strong>double:</strong> Para números de punto flotante de precisión
+          doble. Es el tipo predeterminado para decimales.
+        </li>
+        <li>
+          <strong>boolean:</strong> Solo puede almacenar los valores
+          <code>true</code> o <code>false</code>.
+        </li>
+        <li>
+          <strong>char:</strong> Almacena un solo carácter, como una letra o un
+          símbolo. El valor va entre comillas simples (').
+        </li>
+      </ul>
+
+      <h3>Tipos de Datos No Primitivos (Objetos)</h3>
+      <p>
+        Estos tipos de datos son más complejos. No almacenan el valor
+        directamente, sino una referencia (dirección de memoria) a un objeto.
+      </p>
+      <ul>
+        <li>
+          <strong>String:</strong> Se usa para almacenar texto (una secuencia de
+          caracteres). El valor va entre comillas dobles ("). Es el tipo no
+          primitivo más utilizado.
+        </li>
+        <li>
+          <strong>Arrays:</strong> Colecciones de variables del mismo tipo.
+        </li>
+        <li><strong>Clases:</strong> Tipos de datos que tú mismo creas.</li>
+      </ul>
+
+      <h3>Declaración e Inicialización de Variables</h3>
+      <p>
+        Para usar una variable, primero debes declararla y, opcionalmente, darle
+        un valor inicial.
+      </p>
+      <pre><code>
+// Declaración de una variable (solo se crea la caja)
+int edad;
+
+// Inicialización de la variable (se le da un valor)
+edad = 25;
+
+// Declaración e inicialización en la misma línea
+String nombre = "Juan";
+      </code></pre>
+
+      <h3>Reglas para Nombrar Variables</h3>
+      <p>
+        Sigue estas reglas para nombrar tus variables de manera clara y
+        correcta:
+      </p>
+      <ol>
+        <li>Deben empezar con una letra, _ o $. Nunca con un número.</li>
+        <li>
+          No pueden ser palabras reservadas de Java (ej. int, class, public).
+        </li>
+        <li>Los nombres distinguen entre mayúsculas y minúsculas.</li>
+        <li>
+          La convención de nombramiento más usada es
+          <strong>camelCase</strong> (ej. <code>nombreDeUsuario</code>).
+        </li>
+      </ol>
+
+      <h3>Ejemplo Completo de Código</h3>
+      <p>
+        Aquí tienes un ejemplo que usa los tipos de datos primitivos y no
+        primitivos más comunes.
+      </p>
+      <pre><code>
+// Primitivos
+int numeroEntero = 100000;
+double precio = 99.99;
+boolean estaActivo = true;
+char inicial = 'A';
+
+// No Primitivo
+String mensaje = "Hola Mundo, estoy aprendiendo Java.";
+
+System.out.println("Número entero: " + numeroEntero);
+System.out.println("Precio: " + precio);
+System.out.println("Estado: " + estaActivo);
+System.out.println("Inicial: " + inicial);
+System.out.println("Mensaje: " + mensaje);
+      </code></pre>
+    </div>
+  </body>
+</html>

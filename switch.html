@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Estructura de control switch</h2>
+      <p>
+        La sentencia switch es una alternativa a las largas cadenas de if-else
+        if-else cuando necesitas comparar una variable con múltiples valores
+        específicos. Permite que tu código sea más limpio y legible.
+      </p>
+
+      <h3>Sintaxis y funcionamiento</h3>
+      <p>
+        El programa evalúa una expresión y luego compara su valor con los
+        distintos casos (case). Si encuentra una coincidencia, ejecuta el código
+        de ese bloque.
+      </p>
+      <ul>
+        <li>
+          La expresión dentro de switch puede ser un byte, short, int, char o
+          String.
+        </li>
+        <li>
+          El break es crucial: detiene la ejecución del switch una vez que se
+          encuentra una coincidencia, evitando que el código "se caiga" a los
+          siguientes casos.
+        </li>
+        <li>
+          El default es opcional y se ejecuta si la expresión no coincide con
+          ningún caso. Actúa como el bloque else.
+        </li>
+      </ul>
+      <pre><code>
+int dia = 3;
+String nombreDia;
+
+switch (dia) {
+    case 1:
+        nombreDia = "Lunes";
+        break;
+    case 2:
+        nombreDia = "Martes";
+        break;
+    case 3:
+        nombreDia = "Miércoles"; // El programa entra aquí
+        break; // Y sale del switch
+    case 4:
+        nombreDia = "Jueves";
+        break;
+    case 5:
+        nombreDia = "Viernes";
+        break;
+    default:
+        nombreDia = "Día no válido";
+        break;
+}
+
+System.out.println("El día es: " + nombreDia); // Salida: El día es: Miércoles
+      </code></pre>
+
+      <h3>Importancia de break (fall-through)</h3>
+      <p>
+        Sin la palabra clave break, el código continuaría ejecutándose en los
+        siguientes casos, un comportamiento conocido como fall-through. Esto a
+        menudo causa resultados inesperados.
+      </p>
+      <pre><code>
+int calificacion = 2;
+switch (calificacion) {
+    case 1:
+    case 2:
+    case 3:
+    case 4:
+        System.out.println("Reprobado"); // Este código se ejecuta
+        break;
+    case 5:
+        System.out.println("Aprobado");
+        break;
+    default:
+        System.out.println("Calificación no válida");
+}
+// En este ejemplo, se usan múltiples case sin break para agrupar resultados.
+      </code></pre>
+
+      <h3>Cuándo usar switch vs. if-else if</h3>
+      <p>Usa switch cuando:</p>
+      <ul>
+        <li>Estás comparando una sola variable.</li>
+        <li>
+          La variable tiene un número limitado de valores discretos y conocidos.
+        </li>
+      </ul>
+      <p>Usa if-else if cuando:</p>
+      <ul>
+        <li>Necesitas comparar rangos de valores (ej. edad > 18).</li>
+        <li>Tienes condiciones complejas con operadores lógicos (&&, ||).</li>
+        <li>Tus condiciones involucran múltiples variables.</li>
+      </ul>
+    </div>
+  </body>
+</html>

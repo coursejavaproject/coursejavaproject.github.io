@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Herencia en Java</h2>
+      <p>
+        La herencia es uno de los pilares de la Programación Orientada a Objetos
+        (POO). Es un mecanismo que permite que una clase (la clase hija o
+        subclase) herede las propiedades (atributos y métodos) de otra clase (la
+        clase padre o superclase).
+      </p>
+      <p>
+        Esto promueve la reutilización de código y la creación de una jerarquía
+        de clases. Por ejemplo, una clase Perro puede heredar de una clase
+        Animal, lo que significa que un perro es un tipo de animal y, por lo
+        tanto, tiene sus características generales.
+      </p>
+
+      <h3>1. Clases Padre e Hija</h3>
+      <p>Para que una clase herede de otra, se usa la palabra clave extends.</p>
+      <pre><code>
+// Clase Padre o Superclase
+public class Animal {
+    public void comer() {
+        System.out.println("El animal está comiendo.");
+    }
+}
+
+// Clase Hija o Subclase
+public class Perro extends Animal {
+    public void ladrar() {
+        System.out.println("El perro está ladrando.");
+    }
+}
+        </code></pre>
+
+      <h3>2. Reutilización de Código</h3>
+      <p>
+        La clase Perro hereda el método comer() de la clase Animal. Así, no
+        necesitas reescribir ese método, lo cual hace tu código más limpio y
+        eficiente.
+      </p>
+      <pre><code>
+public static void main(String[] args) {
+    Perro miPerro = new Perro();
+
+    // Usamos el método heredado de la clase Animal
+    miPerro.comer(); // Imprime: El animal está comiendo.
+
+    // Usamos el método propio de la clase Perro
+    miPerro.ladrar(); // Imprime: El perro está ladrando.
+}
+        </code></pre>
+
+      <h3>3. Sobrescritura de Métodos (@Override)</h3>
+      <p>
+        Puedes sobrescribir (o anular) un método heredado para cambiar su
+        comportamiento en la clase hija. Esto se hace usando la anotación
+        @Override.
+      </p>
+      <pre><code>
+// En la clase Perro
+@Override
+public void comer() {
+    System.out.println("El perro está comiendo su croqueta.");
+}
+        </code></pre>
+      <p>
+        Ahora, si llamas a miPerro.comer(), se ejecutará el método de la clase
+        Perro en lugar del de la clase Animal.
+      </p>
+
+      <h3>4. La Palabra Clave super</h3>
+      <p>
+        Se usa para llamar a métodos o constructores de la clase padre. Es útil
+        si quieres extender la funcionalidad de un método en lugar de
+        reemplazarlo por completo.
+      </p>
+      <pre><code>
+@Override
+public void comer() {
+    super.comer(); // Llama al método comer() de la clase padre
+    System.out.println("...y luego bebe agua.");
+}
+        </code></pre>
+    </div>
+  </body>
+</html>

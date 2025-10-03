@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Ciclos y bucles en Java</h2>
+      <p>
+        Los ciclos (o bucles) son estructuras de control que permiten ejecutar
+        un bloque de código repetidamente. Son esenciales para automatizar
+        tareas y procesar grandes conjuntos de datos de manera eficiente.
+      </p>
+
+      <h3>El bucle for</h3>
+      <p>
+        El bucle for es ideal cuando sabes de antemano cuántas veces necesitas
+        repetir una acción. Su sintaxis es clara y concisa.
+      </p>
+      <pre><code>
+// Sintaxis: for (inicialización; condición; incremento)
+for (int i = 0; i < 5; i++) {
+    System.out.println("El número es: " + i);
+}
+
+// Salida:
+// El número es: 0
+// El número es: 1
+// El número es: 2
+// El número es: 3
+// El número es: 4
+      </code></pre>
+
+      <h3>El bucle while</h3>
+      <p>
+        El bucle while se usa cuando no sabes cuántas veces se repetirá el
+        bucle. El código dentro del bucle se ejecuta mientras la condición sea
+        verdadera.
+      </p>
+      <pre><code>
+int contador = 0;
+while (contador < 3) {
+    System.out.println("Contador: " + contador);
+    contador++; // Es crucial para evitar un bucle infinito
+}
+
+// Salida:
+// Contador: 0
+// Contador: 1
+// Contador: 2
+      </code></pre>
+
+      <h3>El bucle do-while</h3>
+      <p>
+        El bucle do-while es similar a while, pero garantiza que el código se
+        ejecute al menos una vez, incluso si la condición es falsa desde el
+        principio.
+      </p>
+      <pre><code>
+int numero = 5;
+do {
+    System.out.println("El bucle se ejecutó.");
+    numero++;
+} while (numero < 5); // La condición es falsa, pero se ejecuta una vez
+
+// Salida:
+// El bucle se ejecutó.
+      </code></pre>
+
+      <h3>Sentencias break y continue</h3>
+      <p>
+        Estas sentencias especiales te dan un control más fino sobre los bucles.
+      </p>
+      <ul>
+        <li>
+          break: Finaliza el bucle de forma inmediata, sin importar la
+          condición.
+        </li>
+        <li>continue: Salta la iteración actual y pasa a la siguiente.</li>
+      </ul>
+      <pre><code>
+for (int i = 1; i <= 10; i++) {
+    if (i == 3) {
+        continue; // Salta la iteración cuando i es 3
+    }
+    if (i == 7) {
+        break; // Sale del bucle completamente
+    }
+    System.out.println("El número es: " + i);
+}
+
+// Salida:
+// El número es: 1
+// El número es: 2
+// El número es: 4
+// El número es: 5
+// El número es: 6
+      </code></pre>
+    </div>
+  </body>
+</html>

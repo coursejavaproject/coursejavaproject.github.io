@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Operadores en Java</h2>
+      <p>
+        Los operadores en Java son símbolos especiales que se utilizan para
+        realizar operaciones con variables y valores. Permiten manipular datos y
+        tomar decisiones dentro de tu código.
+      </p>
+
+      <h3>Operadores Aritméticos</h3>
+      <p>
+        Se usan para realizar operaciones matemáticas comunes como suma, resta,
+        multiplicación y división.
+      </p>
+      <ul>
+        <li><code>+</code> : Suma</li>
+        <li><code>-</code> : Resta</li>
+        <li><code>*</code> : Multiplicación</li>
+        <li><code>/</code> : División</li>
+        <li><code>%</code> : Módulo (devuelve el residuo de una división)</li>
+      </ul>
+      <pre><code>
+int a = 10;
+int b = 3;
+
+System.out.println("a + b = " + (a + b)); // Salida: 13
+System.out.println("a - b = " + (a - b)); // Salida: 7
+System.out.println("a * b = " + (a * b)); // Salida: 30
+System.out.println("a / b = " + (a / b)); // Salida: 3 (división entera)
+System.out.println("a % b = " + (a % b)); // Salida: 1 (el residuo de 10/3)
+      </code></pre>
+
+      <h3>Operadores de Asignación</h3>
+      <p>
+        Se utilizan para asignar un valor a una variable. Son una forma corta de
+        escribir operaciones.
+      </p>
+      <ul>
+        <li><code>=</code> : Asigna un valor</li>
+        <li>
+          <code>+=</code> : Suma y asigna (<code>x += 5</code> es lo mismo que
+          <code>x = x + 5</code>)
+        </li>
+        <li><code>-=</code> : Resta y asigna</li>
+        <li><code>*=</code> : Multiplica y asigna</li>
+        <li><code>/=</code> : Divide y asigna</li>
+      </ul>
+      <pre><code>
+int x = 10;
+x += 5; // x ahora es 15
+System.out.println("x = " + x);
+
+int y = 20;
+y -= 3; // y ahora es 17
+System.out.println("y = " + y);
+      </code></pre>
+
+      <h3>Operadores de Comparación</h3>
+      <p>
+        Comparan dos valores y devuelven un resultado booleano (<code
+          >true</code
+        >
+        o <code>false</code>).
+      </p>
+      <ul>
+        <li><code>==</code> : Igual a</li>
+        <li><code>!=</code> : Diferente de</li>
+        <li><code>></code> : Mayor que</li>
+        <li><code><</code> : Menor que</li>
+        <li><code>>=</code> : Mayor o igual que</li>
+        <li><code><=</code> : Menor o igual que</li>
+      </ul>
+      <pre><code>
+int num1 = 15;
+int num2 = 10;
+
+System.out.println("num1 == num2: " + (num1 == num2)); // Salida: false
+System.out.println("num1 > num2: " + (num1 > num2));   // Salida: true
+System.out.println("num1 != num2: " + (num1 != num2)); // Salida: true
+      </code></pre>
+
+      <h3>Operadores Lógicos</h3>
+      <p>
+        Se usan para combinar expresiones condicionales y determinar la lógica
+        de un programa.
+      </p>
+      <ul>
+        <li>
+          <code>&&</code> : Y lógico (AND). Es <code>true</code> solo si ambas
+          expresiones son verdaderas.
+        </li>
+        <li>
+          <code>||</code> : O lógico (OR). Es <code>true</code> si al menos una
+          de las expresiones es verdadera.
+        </li>
+        <li>
+          <code>!</code> : Negación (NOT). Invierte el resultado booleano.
+        </li>
+      </ul>
+      <pre><code>
+boolean esAdulto = true;
+boolean tieneLicencia = false;
+
+// && (AND)
+if (esAdulto && tieneLicencia) {
+    System.out.println("Puede conducir.");
+} else {
+    System.out.println("No puede conducir."); // Esta se ejecuta
+}
+
+// || (OR)
+boolean tieneDinero = true;
+if (tieneDinero || tieneLicencia) {
+    System.out.println("Puede ir al cine."); // Esta se ejecuta
+}
+      </code></pre>
+    </div>
+  </body>
+</html>

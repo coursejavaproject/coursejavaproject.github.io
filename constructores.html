@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="content-text">
+      <h2>Constructores en Java</h2>
+      <p>
+        Un <strong>constructor</strong> es un método especial en Java que se
+        llama automáticamente cuando se crea un objeto de una clase. Su
+        principal propósito es inicializar los atributos del objeto.
+      </p>
+      <p>
+        Piensa en un constructor como el "preparador" de un objeto. Se asegura
+        de que el objeto esté listo y tenga todos sus valores iniciales
+        definidos antes de que puedas usarlo.
+      </p>
+
+      <h3>Características Clave</h3>
+      <ul>
+        <li>Tienen el mismo nombre que la clase.</li>
+        <li>No tienen un tipo de retorno, ni siquiera void.</li>
+        <li>
+          Pueden ser sobrecargados, lo que significa que una clase puede tener
+          varios constructores con diferentes parámetros.
+        </li>
+      </ul>
+
+      <h3>1. El Constructor por Defecto</h3>
+      <p>
+        Si no defines ningún constructor, Java crea uno por ti. Este es el
+        constructor por defecto, que no toma argumentos y simplemente inicializa
+        los atributos a sus valores predeterminados (ej. 0 para números, null
+        para objetos).
+      </p>
+
+      <h3>2. Constructor sin Parámetros</h3>
+      <p>
+        Puedes definir tu propio constructor sin parámetros si necesitas
+        realizar alguna inicialización específica. Si haces esto, Java ya no
+        creará el constructor por defecto.
+      </p>
+      <pre><code>
+public class Persona {
+    String nombre;
+    int edad;
+
+    // Constructor sin parámetros
+    public Persona() {
+        this.nombre = "Desconocido";
+        this.edad = 0;
+            System.out.println("Se ha creado una persona!");
+    }
+}
+        </code></pre>
+
+      <h3>3. Constructor con Parámetros</h3>
+      <p>
+        Es el tipo más común. Permite inicializar un objeto con valores
+        específicos desde el momento en que se crea, lo cual es muy útil para
+        asegurar que los objetos siempre tengan datos válidos.
+      </p>
+      <pre><code>
+public class Libro {
+    String titulo;
+                String autor;
+                
+    // Constructor con parámetros
+    public Libro(String titulo, String autor) {
+        this.titulo = titulo;
+        this.autor = autor;
+    }
+}
+        </code></pre>
+
+      <h3>4. La Palabra Clave this</h3>
+      <p>
+        El uso de this en un constructor (ej. this.titulo = titulo;) es una
+        buena práctica para distinguir entre el atributo de la clase
+        (this.titulo) y el parámetro que se le pasa al constructor (titulo).
+      </p>
+
+      <h3>Ejemplo de Creación de Objetos</h3>
+      <p>
+        Aquí te mostramos cómo usar los constructores para crear objetos de las
+        clases Persona y Libro.
+      </p>
+      <pre><code>
+public static void main(String[] args) {
+    // Se llama al constructor sin parámetros
+    Persona persona1 = new Persona(); 
+    System.out.println(persona1.nombre); // Imprime: Desconocido
+
+    // Se llama al constructor con parámetros
+    Libro libro1 = new Libro("Cien años de soledad", "Gabriel García Márquez");
+    System.out.println(libro1.titulo); // Imprime: Cien años de soledad
+}
+        </code></pre>
+    </div>
+  </body>
+</html>
